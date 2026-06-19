@@ -1,0 +1,12 @@
+# Reference template — the values actually applied are controlled by the
+# variables at the top of scripts/01_ssh_hardening.sh, which edits the
+# live /etc/ssh/sshd_config in place rather than overwriting it wholesale
+# (so any other distro-specific defaults are preserved).
+
+Port 2222
+PermitRootLogin no
+MaxAuthTries 3
+AllowUsers kali
+PubkeyAuthentication yes
+PasswordAuthentication no
+X11Forwarding no

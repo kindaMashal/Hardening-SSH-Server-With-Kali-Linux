@@ -1,0 +1,11 @@
+# Reference template — values actually applied are controlled by the
+# variables at the top of scripts/02_fail2ban_setup.sh.
+
+[sshd]
+enabled  = true
+port     = 2222
+filter   = sshd
+logpath  = /var/log/auth.log
+maxretry = 3
+bantime  = 3600
+findtime = 600
